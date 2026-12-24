@@ -1,0 +1,540 @@
+
+/* =========================
+   MAIN FRUIT PAGE
+========================= */
+
+.fruit-page {
+  width: 100%;
+  max-width: 100%;
+  min-height: 100vh;
+  padding: 30px 5%;
+  background: #f8faf7;
+  color: #263d2e;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+  overflow-x: clip;
+}
+
+.fruit-page *,
+.fruit-page *::before,
+.fruit-page *::after {
+  box-sizing: border-box;
+}
+
+.fruit-page img {
+  display: block;
+  max-width: 100%;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.fruit-hero {
+  width: 100%;
+  min-height: 420px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 35px;
+  padding: 45px;
+  border-radius: 25px;
+  background: linear-gradient(120deg, #e1f6e5, #f3f9e9);
+  overflow: hidden;
+}
+
+.fruit-hero-content {
+  min-width: 0;
+}
+
+.fruit-label {
+  display: inline-block;
+  color: #269b59;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.fruit-hero-content h1 {
+  color: #183d27;
+  font-size: clamp(32px, 4vw, 49px);
+  line-height: 1.2;
+  margin: 18px 0;
+}
+
+.fruit-hero-content h1 span {
+  display: block;
+  color: #269b59;
+}
+
+.fruit-hero-content p {
+  max-width: 480px;
+  color: #64786a;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.fruit-shop-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 18px;
+  padding: 14px 25px;
+  border-radius: 30px;
+  background: #269b59;
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.fruit-shop-btn:hover {
+  background: #176d3b;
+  transform: translateY(-3px);
+}
+
+.fruit-shop-btn span {
+  font-size: 20px;
+}
+
+.fruit-hero-points {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 25px;
+  color: #477653;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.fruit-hero-image {
+  position: relative;
+  width: 100%;
+  height: 330px;
+  min-width: 0;
+  border-radius: 22px;
+}
+
+.fruit-hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 22px;
+}
+
+.fruit-image-badge {
+  position: absolute;
+  right: -12px;
+  bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 15px 22px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+}
+
+.fruit-image-badge strong {
+  color: #269b59;
+  font-size: 25px;
+}
+
+.fruit-image-badge span {
+  color: #64786a;
+  font-size: 11px;
+}
+
+/* =========================
+   BENEFITS SECTION
+========================= */
+
+.fruit-benefits {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin: 35px 0 65px;
+}
+
+.fruit-benefit {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 20px 15px;
+  background: white;
+  border: 1px solid #edf0ed;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.fruit-benefit > span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  background: #eff9f0;
+  border-radius: 12px;
+  font-size: 25px;
+}
+
+.fruit-benefit h3 {
+  color: #263d2e;
+  font-size: 14px;
+  margin: 0 0 6px;
+}
+
+.fruit-benefit p {
+  color: #929b93;
+  font-size: 11px;
+  margin: 0;
+}
+
+/* =========================
+   FRUIT PRODUCTS SECTION
+========================= */
+
+.fruit-products {
+  width: 100%;
+  min-width: 0;
+  margin-bottom: 65px;
+}
+
+.fruit-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.fruit-section-heading h2 {
+  color: #203d2b;
+  font-size: clamp(25px, 3vw, 32px);
+  margin: 10px 0;
+}
+
+.fruit-section-heading p {
+  color: #888;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.fruit-count {
+  color: #269b59;
+  font-size: 14px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+/* =========================
+   FRUIT GRID
+========================= */
+
+.fruit-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 23px;
+  width: 100%;
+}
+
+/* =========================
+   FRUIT CARD
+========================= */
+
+.fruit-card {
+  min-width: 0;
+  background: white;
+  border: 1px solid #edf0ed;
+  border-radius: 17px;
+  overflow: hidden;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.05);
+  transition: 0.3s ease;
+}
+
+.fruit-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.10);
+}
+
+.fruit-card-image {
+  position: relative;
+  width: 100%;
+  height: 195px;
+  overflow: hidden;
+  background: #f0f5ef;
+}
+
+.fruit-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.fruit-card:hover .fruit-card-image img {
+  transform: scale(1.07);
+}
+
+.fruit-tag {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 7px 12px;
+  color: white;
+  background: #269b59;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+/* FRUIT CARD CONTENT */
+
+.fruit-card-content {
+  padding: 16px;
+}
+
+.fruit-card-content h3 {
+  color: #263d2e;
+  font-size: 17px;
+  margin: 0 0 8px;
+}
+
+.fruit-quantity {
+  color: #929b93;
+  font-size: 12px;
+  margin: 0 0 17px;
+}
+
+.fruit-card-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.fruit-card-bottom strong {
+  color: #1e733e;
+  font-size: 20px;
+}
+
+.fruit-card-bottom div span {
+  color: #929b93;
+  font-size: 11px;
+}
+
+.fruit-card-bottom button {
+  padding: 9px 15px;
+  border: 1px solid #269b59;
+  border-radius: 8px;
+  background: white;
+  color: #269b59;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  white-space: nowrap;
+}
+
+.fruit-card-bottom button:hover {
+  background: #269b59;
+  color: white;
+}
+
+/* =========================
+   BOTTOM BANNER
+========================= */
+
+.fruit-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  padding: 40px;
+  border-radius: 22px;
+  background: linear-gradient(120deg, #1e693b, #329b5c);
+  color: white;
+}
+
+.fruit-banner > div:first-child {
+  min-width: 0;
+}
+
+.fruit-banner span {
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #d4f5df;
+}
+
+.fruit-banner h2 {
+  font-size: clamp(22px, 3vw, 30px);
+  margin: 12px 0;
+}
+
+.fruit-banner p {
+  color: #e0f5e6;
+  font-size: 14px;
+}
+
+.fruit-banner-emoji {
+  font-size: 35px;
+  white-space: nowrap;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 1000px) {
+  .fruit-hero {
+    padding: 30px;
+    gap: 25px;
+  }
+
+  .fruit-benefits {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .fruit-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+  .fruit-page {
+    padding: 20px 4%;
+  }
+
+  .fruit-hero {
+    grid-template-columns: 1fr;
+    padding: 25px 20px;
+  }
+
+  .fruit-hero-content h1 {
+    font-size: 34px;
+  }
+
+  .fruit-hero-image {
+    height: 250px;
+  }
+
+  .fruit-image-badge {
+    right: 8px;
+  }
+
+  .fruit-hero-points {
+    gap: 10px;
+  }
+
+  .fruit-benefits {
+    gap: 12px;
+    margin: 25px 0 45px;
+  }
+
+  .fruit-benefit {
+    padding: 14px 10px;
+  }
+
+  .fruit-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .fruit-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .fruit-card-image {
+    height: 155px;
+  }
+
+  .fruit-card-content {
+    padding: 12px;
+  }
+
+  .fruit-card-content h3 {
+    font-size: 14px;
+  }
+
+  .fruit-card-bottom {
+    flex-wrap: wrap;
+  }
+
+  .fruit-card-bottom strong {
+    font-size: 17px;
+  }
+
+  .fruit-card-bottom button {
+    padding: 7px 11px;
+  }
+
+  .fruit-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 28px 20px;
+  }
+
+  .fruit-banner-emoji {
+    font-size: 28px;
+  }
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 420px) {
+  .fruit-hero-content h1 {
+    font-size: 29px;
+  }
+
+  .fruit-hero-image {
+    height: 210px;
+  }
+
+  .fruit-benefit {
+    gap: 8px;
+  }
+
+  .fruit-benefit > span {
+    width: 38px;
+    height: 38px;
+    font-size: 20px;
+  }
+
+  .fruit-benefit h3 {
+    font-size: 12px;
+  }
+
+  .fruit-benefit p {
+    font-size: 10px;
+  }
+
+  .fruit-grid {
+    gap: 10px;
+  }
+
+  .fruit-card-image {
+    height: 125px;
+  }
+
+  .fruit-card-content {
+    padding: 10px;
+  }
+
+  .fruit-card-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .fruit-card-bottom button {
+    width: 100%;
+  }
+}

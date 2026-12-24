@@ -1,0 +1,574 @@
+
+.beverages-page {
+  width: 100%;
+  overflow: hidden;
+  background: #fbfffd;
+  color: #203b37;
+  font-family: Arial, sans-serif;
+}
+
+/* HERO SECTION */
+
+.beverages-hero {
+  min-height: 570px;
+  padding: 65px 8%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 45px;
+  background: linear-gradient(120deg, #e4f8f3, #f2fbeb);
+}
+
+.beverages-hero-content {
+  max-width: 570px;
+}
+
+.beverages-label {
+  color: #168e82;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.beverages-hero h1 {
+  font-size: clamp(42px, 5vw, 67px);
+  line-height: 1.12;
+  margin: 22px 0;
+  color: #1d413b;
+  font-weight: 800;
+}
+
+.beverages-hero h1 span {
+  color: #24a99a;
+  font-family: Georgia, serif;
+  font-style: italic;
+}
+
+.beverages-hero-content > p {
+  color: #71837c;
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 470px;
+  margin-bottom: 28px;
+}
+
+.beverages-hero-btn {
+  display: inline-flex;
+  gap: 20px;
+  align-items: center;
+  background: #159889;
+  color: white;
+  text-decoration: none;
+  padding: 15px 25px;
+  border-radius: 5px;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.beverages-hero-btn:hover {
+  background: #087469;
+  color: white;
+  transform: translateY(-3px);
+}
+
+.beverages-hero-stats {
+  display: flex;
+  gap: 35px;
+  margin-top: 42px;
+}
+
+.beverages-hero-stats div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.beverages-hero-stats strong {
+  color: #138b7c;
+  font-size: 19px;
+}
+
+.beverages-hero-stats small {
+  color: #84958d;
+  font-size: 12px;
+}
+
+.beverages-hero-image {
+  height: 430px;
+  position: relative;
+  border-radius: 150px 18px 18px 18px;
+}
+
+.beverages-hero-image > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: inherit;
+  box-shadow: 0 20px 50px rgba(27, 95, 77, 0.15);
+}
+
+.beverages-floating-card {
+  position: absolute;
+  bottom: 25px;
+  left: -35px;
+  background: white;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+.beverages-floating-card > span {
+  font-size: 30px;
+}
+
+.beverages-floating-card div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.beverages-floating-card strong {
+  font-size: 14px;
+}
+
+.beverages-floating-card small {
+  color: #84958d;
+  font-size: 11px;
+}
+
+/* CATEGORY SECTION */
+
+.beverages-category-section,
+.beverages-products-section {
+  padding: 85px 8%;
+}
+
+.beverages-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 20px;
+  margin-bottom: 35px;
+}
+
+.beverages-heading h2 {
+  font-size: 36px;
+  margin: 12px 0 0;
+  color: #21433d;
+  font-weight: 800;
+}
+
+.beverages-heading > p {
+  color: #87968f;
+  font-size: 14px;
+}
+
+.beverages-category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.beverages-category-card {
+  height: 290px;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+  background: #e7f5ee;
+}
+
+.beverages-category-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.5s;
+}
+
+.beverages-category-card:hover img {
+  transform: scale(1.1);
+}
+
+.beverages-category-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  padding: 22px;
+  background: linear-gradient(transparent 20%, rgba(5, 45, 39, 0.8));
+  color: white;
+}
+
+.beverages-category-overlay h3 {
+  font-size: 21px;
+  margin: 0 0 6px;
+}
+
+.beverages-category-overlay p {
+  font-size: 12px;
+  color: #e1f4ed;
+  margin: 0 0 12px;
+}
+
+.beverages-category-overlay span {
+  font-size: 13px;
+  font-weight: 700;
+  color: #baf2dc;
+}
+
+/* BENEFITS */
+
+.beverages-benefits {
+  margin: 0 8%;
+  padding: 30px 25px;
+  background: #eaf7f1;
+  border-radius: 12px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.beverages-benefits > div {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.beverages-benefits > div > span {
+  font-size: 30px;
+}
+
+.beverages-benefits h4 {
+  font-size: 14px;
+  margin: 0 0 6px;
+  color: #26776a;
+}
+
+.beverages-benefits p {
+  font-size: 11px;
+  color: #84978e;
+  margin: 0;
+}
+
+/* PRODUCTS */
+
+.beverages-products-section {
+  padding-top: 90px;
+}
+
+.beverages-products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.beverages-product-card {
+  position: relative;
+  background: white;
+  border: 1px solid #e8f0ec;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.beverages-product-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 30px rgba(28, 85, 70, 0.1);
+}
+
+.beverages-product-tag {
+  position: absolute;
+  top: 13px;
+  left: 13px;
+  z-index: 2;
+  background: #e3f6ef;
+  color: #198575;
+  padding: 7px 10px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.beverages-product-image {
+  height: 220px;
+  background: #f1faf6;
+  overflow: hidden;
+}
+
+.beverages-product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.beverages-product-card:hover .beverages-product-image img {
+  transform: scale(1.06);
+}
+
+.beverages-product-details {
+  padding: 18px;
+}
+
+.beverages-product-details > p {
+  font-size: 11px;
+  color: #8d9d94;
+  margin: 0 0 8px;
+}
+
+.beverages-product-details h3 {
+  font-size: 16px;
+  color: #29453e;
+  margin: 0 0 18px;
+}
+
+.beverages-product-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.beverages-product-bottom > div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.beverages-product-bottom strong {
+  font-size: 18px;
+  color: #159889;
+}
+
+.beverages-product-bottom del {
+  font-size: 11px;
+  color: #a3b0a8;
+}
+
+.beverages-product-bottom button {
+  background: #159889;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  padding: 9px 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.beverages-product-bottom button:hover {
+  background: #087469;
+}
+
+/* PROMOTIONAL BANNER */
+
+.beverages-promo {
+  margin: 10px 8% 70px;
+  min-height: 390px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #e0f2e8;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.beverages-promo-content {
+  padding: 55px 45px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.beverages-promo-content > span {
+  color: #168e82;
+  letter-spacing: 2px;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.beverages-promo-content h2 {
+  font-size: 38px;
+  line-height: 1.2;
+  color: #25453d;
+  margin: 18px 0;
+}
+
+.beverages-promo-content h2 em {
+  color: #27a997;
+  font-family: Georgia, serif;
+}
+
+.beverages-promo-content p {
+  color: #71877d;
+  font-size: 14px;
+  line-height: 1.8;
+  max-width: 400px;
+}
+
+.beverages-promo-content a {
+  margin-top: 15px;
+  color: #137d70;
+  font-weight: 800;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.beverages-promo-content a:hover {
+  text-decoration: underline;
+}
+
+.beverages-promo-image {
+  min-height: 390px;
+}
+
+.beverages-promo-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* BOTTOM */
+
+.beverages-bottom {
+  text-align: center;
+  padding: 15px 20px 75px;
+}
+
+.beverages-bottom h2 {
+  color: #244b41;
+  font-size: 27px;
+  margin-bottom: 12px;
+}
+
+.beverages-bottom p {
+  color: #899b91;
+  font-size: 14px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 992px) {
+  .beverages-hero {
+    padding: 55px 5%;
+    gap: 25px;
+  }
+
+  .beverages-category-section,
+  .beverages-products-section {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .beverages-category-grid,
+  .beverages-products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .beverages-benefits {
+    margin: 0 5%;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .beverages-promo {
+    margin-left: 5%;
+    margin-right: 5%;
+  }
+}
+
+@media (max-width: 650px) {
+  .beverages-hero {
+    grid-template-columns: 1fr;
+    padding: 45px 6%;
+  }
+
+  .beverages-hero h1 {
+    font-size: 43px;
+  }
+
+  .beverages-hero-image {
+    height: 300px;
+    margin: 15px 0 15px 20px;
+  }
+
+  .beverages-floating-card {
+    left: -15px;
+  }
+
+  .beverages-hero-stats {
+    gap: 20px;
+  }
+
+  .beverages-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .beverages-heading h2 {
+    font-size: 28px;
+  }
+
+  .beverages-category-grid,
+  .beverages-products-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .beverages-category-card {
+    height: 220px;
+  }
+
+  .beverages-category-overlay {
+    padding: 13px;
+  }
+
+  .beverages-category-overlay h3 {
+    font-size: 16px;
+  }
+
+  .beverages-product-image {
+    height: 145px;
+  }
+
+  .beverages-product-details {
+    padding: 12px;
+  }
+
+  .beverages-product-details h3 {
+    font-size: 13px;
+  }
+
+  .beverages-product-bottom {
+    align-items: flex-start;
+    gap: 10px;
+    flex-direction: column;
+  }
+
+  .beverages-benefits {
+    grid-template-columns: 1fr;
+    padding: 25px;
+  }
+
+  .beverages-promo {
+    grid-template-columns: 1fr;
+  }
+
+  .beverages-promo-content {
+    padding: 35px 25px;
+  }
+
+  .beverages-promo-content h2 {
+    font-size: 31px;
+  }
+
+  .beverages-promo-image {
+    min-height: 240px;
+  }
+
+  .beverages-bottom h2 {
+    font-size: 22px;
+  }
+}
